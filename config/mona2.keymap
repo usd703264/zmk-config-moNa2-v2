@@ -25,16 +25,6 @@ https: &mt {
             bindings = <&lt 4 ESC>;
             key-positions = <39 38>;
         };
-
-        lang1 {
-            bindings = <&kp LANGUAGE_1>;
-            key-positions = <6 17>;
-        };
-
-        lang2 {
-            bindings = <&kp LANGUAGE_2>;
-            key-positions = <13 3>;
-        };
     };
 
     macros {
