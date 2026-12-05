@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - ''
+  - LANGUAGE 1
   - H
   - J
   - {t: K, h: SCROLL}
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - PRINTSCREEN
-  - ''
+  - LANGUAGE 2
   - N
   - M
   - ','
@@ -36,8 +36,8 @@ layers:
   - /
   - ESCAPE
   - LEFT ALT
-  - LCTRL
-  - {t: TAB, h: '2'}
+  - TAB
+  - {t: LCTRL, h: '2'}
   - {t: SPACE, h: '1'}
   - LEFT SHIFT
   - {t: BACKSPACE, h: '3'}
@@ -263,7 +263,3 @@ layers:
 combos:
 - p: [39, 38]
   k: {t: ESC, h: '4'}
-- p: [6, 17]
-  k: LANGUAGE 1
-- p: [13, 3]
-  k: LANGUAGE 2
