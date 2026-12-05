@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - LANGUAGE 1
+  - LANGUAGE 2
   - H
   - J
   - {t: K, h: SCROLL}
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - PRINTSCREEN
-  - LANGUAGE 2
+  - LANGUAGE 1
   - N
   - M
   - ','
