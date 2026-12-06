@@ -27,12 +27,12 @@ https: &mt {
         };
 
         lang2 {
-            bindings = <&kp LANGUAGE_2>;
+            bindings = <&kp LANGUAGE_1>;
             key-positions = <6 17>;
         };
 
         lang1 {
-            bindings = <&kp LANGUAGE_1>;
+            bindings = <&kp LANGUAGE_2>;
             key-positions = <3 13>;
         };
     };
