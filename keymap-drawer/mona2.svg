@@ -189,9 +189,6 @@ path.combo {
 </g>
 <g transform="translate(420, 84)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="0" dy="1.2em" style="font-size: 88%">2</tspan>
-</text>
 </g>
 <g transform="translate(476, 84)" class="key keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -241,9 +238,6 @@ path.combo {
 </g>
 <g transform="translate(420, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="0" dy="1.2em" style="font-size: 88%">1</tspan>
-</text>
 </g>
 <g transform="translate(476, 140)" class="key keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -277,11 +271,11 @@ path.combo {
 </g>
 <g transform="translate(140, 196)" class="key keypos-35">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">TAB</text>
+<text x="0" y="0" class="key tap">LCTRL</text>
 </g>
 <g transform="translate(196, 196)" class="key keypos-36">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">LCTRL</text>
+<text x="0" y="0" class="key tap">TAB</text>
 <a href="#x_x">
 <text x="0" y="24" class="key hold layer-activator">2</text>
 </a></g>
@@ -319,6 +313,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 280)" class="layer-1">
@@ -502,6 +508,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 560)" class="layer-2">
@@ -673,6 +691,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 840)" class="layer-3">
@@ -860,6 +890,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1120)" class="layer-4">
@@ -1052,6 +1094,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1400)" class="layer-MOUSE">
@@ -1200,6 +1254,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1680)" class="layer-SCROLL">
@@ -1380,6 +1446,18 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="207" class="combo hold layer-activator">4</text>
 </a></g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="518" y="43" width="28" height="26" class="combo"/>
+<text x="532" y="56" class="combo tap">
+<tspan x="532" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="532" dy="1.2em" style="font-size: 88%">2</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="182" y="43" width="28" height="26" class="combo"/>
+<text x="196" y="56" class="combo tap">
+<tspan x="196" dy="-0.6em" style="font-size: 88%">LANGUAGE</tspan><tspan x="196" dy="1.2em" style="font-size: 88%">1</tspan>
+</text>
+</g>
 </g>
 </g>
 </svg>
