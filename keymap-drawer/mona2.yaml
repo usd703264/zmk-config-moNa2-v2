@@ -264,6 +264,6 @@ combos:
 - p: [39, 38]
   k: {t: ESC, h: '4'}
 - p: [6, 17]
-  k: LANGUAGE 2
-- p: [3, 13]
   k: LANGUAGE 1
+- p: [3, 13]
+  k: LANGUAGE 2
